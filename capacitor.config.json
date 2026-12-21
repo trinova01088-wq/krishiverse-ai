@@ -1,0 +1,9 @@
+{
+  "appId": "com.krishiverse.ai",
+  "appName": "KRISHIVERSE AI",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
