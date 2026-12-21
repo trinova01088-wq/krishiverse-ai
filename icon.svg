@@ -1,0 +1,17 @@
+<svg width="512" height="512" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="kvGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#064e3b"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="#064e3b"/>
+  <rect width="48" height="48" rx="12" fill="url(#kvGrad)"/>
+  <path d="M13 33C13 20 22 12 35 12C35 25 27 34 15 35" fill="#d9f99d" fill-opacity="0.95"/>
+  <path d="M13 35C18 29 24 23 32 15" stroke="#064e3b" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="24" cy="23" r="2.2" fill="#064e3b"/>
+  <circle cx="29.5" cy="26.5" r="1.8" fill="#064e3b"/>
+  <path d="M24 23L29.5 26.5" stroke="#064e3b" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="19" cy="21" r="1.7" fill="#064e3b"/>
+  <path d="M22.5 21.8L20.5 21.2" stroke="#064e3b" stroke-width="1.4" stroke-linecap="round"/>
+</svg>

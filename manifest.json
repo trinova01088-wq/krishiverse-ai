@@ -1,0 +1,17 @@
+{
+  "name": "KRISHIVERSE AI",
+  "short_name": "KrishiVerse",
+  "description": "बीज से बाजार तक, AI आपके साथ। Smart Indian Agriculture Business Manager.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#064e3b",
+  "theme_color": "#064e3b",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
